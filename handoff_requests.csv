@@ -1,0 +1,16 @@
+request_id,route,impact,needed_by,owner,summary
+S01,Blue,Planned,2026-12-01,Planner A,Platform sign review
+S02,Green,Urgent,2026-12-02,Planner B,Access advisory review
+S03,,Planned,2026-12-03,Planner A,Missing route test
+S04,5,Planned,2026-12-04,Planner C,Stop notice review
+S05,9,,2026-12-05,Planner B,Missing impact test
+S06,Blue,Planned,2026-12-06,Planner A,Wayfinding draft
+S07,Green,Urgent,2026-12-07,Planner B,Connection notice
+S08,14,Planned,2026-12-08,,Missing owner test
+S09,22,Planned,2026-12-09,Planner C,Public message review
+S10,7,Planned,not-a-date,Planner A,Invalid date test
+S11,Blue,Planned,2026-12-11,Planner B,Closeout summary
+S04,5,Planned,2026-12-04,Planner C,Duplicate ID test
+S12,Blue,Urgent,2026-11-15,Planner A,Past due urgent escalation test
+S13,Green,Planned,2026-11-20,Planner C,Same-day review boundary test
+S14,999,Planned,2026-12-10,Unverified Owner,Known limit unverified route and owner
